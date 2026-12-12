@@ -1,0 +1,8 @@
+# Visual Studio local state
+.vs/
+*.suo
+*.user
+
+# .NET build and restore outputs
+[Bb]in/
+[Oo]bj/
